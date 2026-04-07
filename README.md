@@ -1,48 +1,49 @@
 # Hi, I'm **Plutoteo0** 👋
 
-## About Me
+## 🚀 AI-Driven Developer & Web Explorer
 
-I am a **student** currently learning **web development**.
-I focus on building a strong foundation in frontend development and improving my skills through consistent practice and real projects.
-I am **open to new challenges** and would be glad to join an **internship / traineeship** to gain hands-on experience and learn from real-world projects.
+I am a passionate **developer** bridging the gap between **Modern Web Development** and **Practical AI/ML**. 
+Currently, I am building **Django Smart Mentor**, a custom RAG (Retrieval-Augmented Generation) system that runs locally on my hardware.
 
----
-
-## What I Do 💼
-
-* Learn and practice modern web development concepts
-* Build web pages using **HTML and CSS**
-* Add interactivity with **JavaScript**
-* Work with **Git and GitHub**
-* Develop small learning and pet projects
+I am **actively seeking an internship or traineeship** where I can apply my skills in AI integration, backend logic, and frontend interfaces to real-world challenges.
 
 ---
 
-## Skills 🛠️
-
-**Languages & Technologies:**
-`HTML` `CSS` `JavaScript`
-
-**Tools:**
-`Git` `GitHub` `VS Code`
-
----
-
-## Goals 🎯
-
-* Grow as a frontend developer
-* Build a strong portfolio of web projects
-* Write clean and maintainable code
-* Get an **internship / traineeship** and gain real-world development experience
+## 🧠 Current Project: Django Smart Mentor
+I've developed a local AI assistant that:
+*   **Scrapes** official Django documentation using `BeautifulSoup4`.
+*   **Processes** data into a vector knowledge base.
+*   **Operates** using **Llama 3.2** via Ollama, accelerated by **NVIDIA CUDA** on my local RTX 4060.
+*   *Next step: Building a FastAPI backend and React Native mobile interface.*
 
 ---
 
-## Contact 📬
+## 🛠️ Tech Stack & Skills
 
-* Email: [plutoteo0@gmail.com](mailto:plutoteo0@gmail.com)
-* Telegram: [@Lonely_Yak](https://t.me/Lonely_Yak)
-* GitHub: [https://github.com/Plutoteo0](https://github.com/Plutoteo0)
+**AI & Data Engineering:**
+`Python` `PyTorch (CUDA)` `Sentence-Transformers` `RAG Systems` `Web Scraping (BS4)`
+
+**Web Development:**
+`HTML5` `CSS3` `JavaScript (ES6+)` `FastAPI (Learning)` `React Native (Learning)`
+
+**Tools & Workflow:**
+`Git` `GitHub` `Anaconda` `VS Code` `Linux/Windows`
 
 ---
 
-Thanks for visiting my profile 🙂
+## 🎯 Goals for 2026
+*   ✅ Deploy a fully functional RAG System with a dedicated API.
+*   📱 Build a cross-platform mobile app in React Native.
+*   🐍 Master Django and its ecosystem.
+*   💼 Secure a **traineeship/internship** to learn from industry pros.
+
+---
+
+## 📬 Get in Touch
+
+*   **Email:** [plutoteo0@gmail.com](mailto:plutoteo0@gmail.com)
+*   **Telegram:** [@Lonely_Yak](https://t.me/Lonely_Yak)
+*   **GitHub:** [https://github.com/Plutoteo0](https://github.com/Plutoteo0)
+
+---
+*“Building tools that bridge the gap between human questions and machine intelligence.”* 🚀
